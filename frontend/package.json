@@ -1,0 +1,15 @@
+{
+  "name": "meeting-intelligence-ui",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0",
+    "cert:install": "mkcert -install",
+    "cert:generate": "mkcert -cert-file cert.pem -key-file key.pem localhost 127.0.0.1 ancient-fox.lancert.dev"
+  },
+  "dependencies": { "@vitejs/plugin-react": "^4.3.4", "vite": "^6.3.5", "react": "^18.3.1", "react-dom": "^18.3.1", "lucide-react": "^0.468.0" },
+  "devDependencies": {}
+}

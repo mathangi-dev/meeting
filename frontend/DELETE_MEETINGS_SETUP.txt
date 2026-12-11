@@ -1,0 +1,9 @@
+VISIBLE DELETE BUTTON UPDATE
+
+1. Stop the Vite frontend server with Ctrl+C.
+2. Extract this ZIP. Copy the included frontend/src/main.jsx and frontend/src/style.css into your existing project, replacing those two files.
+3. Restart from the frontend folder: npm run dev -- --host 0.0.0.0
+4. In the browser, hard refresh with Ctrl+Shift+R, then sign out/in if needed.
+5. The Overview now lists all accessible meetings (not only the first four). A visible Delete button appears for meetings where your account is the head. You can also open a meeting and use Delete this meeting in its header area.
+
+The backend must have DELETE /meetings/{meeting_id} and enforce that only the meeting head can delete.

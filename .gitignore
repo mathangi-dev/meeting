@@ -1,0 +1,34 @@
+# Node
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Python
+backend/venv/
+__pycache__/
+*.py[cod]
+*$py.class
+backend/*.db
+*.db
+*.bak
+
+# Environment variables & secrets
+.env
+!.env.example
+backend/.env
+!backend/.env.example
+frontend/.env
+!frontend/.env.example
+
+# SSL / TLS Private Keys & Certificates
+*.key
+*.key.pem
+key.pem
+rootCA-key.pem
+*.pfx
+*.p12
+frontend/ca.crt
+frontend/ca.pem
+frontend/cert.pem
+
